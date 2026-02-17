@@ -1,0 +1,17 @@
+.git
+.gitignore
+
+# Binaries / build artifacts
+webcharge
+*.exe
+*.out
+
+# Editor and OS files
+.vscode
+.idea
+*.swp
+*.swo
+.DS_Store
+
+# Docs and metadata not required to build runtime image
+LICENSE
